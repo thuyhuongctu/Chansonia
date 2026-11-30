@@ -30,6 +30,8 @@ const SERVER_NAME: Record<string, string> = {
 
 export function resolveAudio(src: string): string {
   if (/^https?:\/\//.test(src)) return src;
+  // Tệp trong public/media/ được đưa lên cùng app (cả bản trực tuyến), không lấy từ máy chủ nhạc.
+  if (src.startsWith("media/")) return src;
   if (!IS_STREAMING) return src;
   const file = src.replace(/^.*\//, "");
   return `${BASE}/${SERVER_NAME[file] ?? file}`;

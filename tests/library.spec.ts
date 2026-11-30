@@ -291,3 +291,14 @@ test("MV «The Symphony of Decisions» có trong mục Video của BizOnland, k�
   await expect(row).toContainText("The Symphony of Decisions");
   await expect(row.locator("img")).toHaveAttribute("src", "video/the-symphony-of-decisions.webp");
 });
+
+test("«The Symphony of Decisions» phát được: tệp nhạc đi cùng app (public/media/)", async ({ page }) => {
+  const res = await page.request.get("/media/the-symphony-of-decisions.mp3");
+  expect(res.status()).toBe(200);
+  expect((await res.body()).subarray(0, 3).toString("latin1")).toBe("ID3");
+  await page.goto("/?bai=bizon-the-symphony-of-decisions");
+  await page.getByRole("button", { name: "Phát", exact: true }).first().click();
+  await expect
+    .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))
+    .toMatch(/\/media\/the-symphony-of-decisions\.mp3$/);
+});
