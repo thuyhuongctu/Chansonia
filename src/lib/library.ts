@@ -392,6 +392,14 @@ const BIZON_COLLECTION: Collection = {
       youtube: "7terx4NQUU4",
       poster: "video/southern-horizons.webp",
     },
+    {
+      id: "bizon-mv-the-symphony-of-decisions",
+      title: "The Symphony of Decisions · BizOn Land Anthem",
+      meta: "MV 3D · Bến BizOn 3D · Anh · Việt · YouTube",
+      duration: "4:04",
+      youtube: "DHpSuNHmZEM",
+      poster: "video/the-symphony-of-decisions.webp",
+    },
   ],
 };
 

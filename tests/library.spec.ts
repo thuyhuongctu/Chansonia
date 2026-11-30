@@ -282,3 +282,12 @@ test("«The Symphony of Decisions»: bài mới của BizOnland, lời chạy th
   await expect(page.locator("[data-translation]").first()).toHaveText("Ten years hugging thick textbooks");
   await expect(page.locator("[data-credits-doi]")).toHaveAttribute("href", "https://doi.org/10.5281/zenodo.21592241");
 });
+
+test("MV «The Symphony of Decisions» có trong mục Video của BizOnland, kèm ảnh bìa riêng", async ({ page }) => {
+  await openApp(page);
+  await page.getByRole("tab", { name: "BizOnland", exact: true }).click();
+  await page.getByRole("tab", { name: /^Video ·/ }).click();
+  const row = page.locator('[data-video-id="bizon-mv-the-symphony-of-decisions"]');
+  await expect(row).toContainText("The Symphony of Decisions");
+  await expect(row.locator("img")).toHaveAttribute("src", "video/the-symphony-of-decisions.webp");
+});

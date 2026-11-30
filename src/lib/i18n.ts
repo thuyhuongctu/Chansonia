@@ -381,6 +381,7 @@ const DATA: Record<string, Row> = {
   "Cầu nối": { en: "Bridge", fr: "Pont" },
   "Đoạn nói": { en: "Spoken", fr: "Parlé" },
   "Rap": { en: "Rap", fr: "Rap" },
+  "MV 3D · Bến BizOn 3D · Anh · Việt · YouTube": { en: "3D music video · BizOn Wharf 3D · English · Vietnamese · YouTube", fr: "Clip 3D · Quai BizOn 3D · anglais · vietnamien · YouTube" },
   "Bản tin nóng": { en: "Breaking news", fr: "Flash info" },
   "Câu đố thực tế": { en: "Reality quiz", fr: "Quiz de la réalité" },
   "Lời kết": { en: "Final announcement", fr: "Annonce finale" },

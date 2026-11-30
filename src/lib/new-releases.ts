@@ -12,6 +12,7 @@ export const NEW_RELEASES: Record<string, string> = {
   "chung-ta-cung-di": "2026-11-16",
   "trong-toi-co-mot-nuoc-nam": "2026-11-14",
   // Video
+  "bizon-mv-the-symphony-of-decisions": "2026-11-30",
   "bizon-mv-southern-horizons": "2026-11-23",
   "trong-toi-co-mot-nuoc-nam-demo": "2026-11-20",
   "nhanh-xuan-ben-cua-so-mv": "2026-11-18",
