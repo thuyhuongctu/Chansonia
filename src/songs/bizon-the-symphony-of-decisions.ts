@@ -1,0 +1,203 @@
+import type { RawSong } from "@/lib/catalog";
+
+/**
+ * «The Symphony of Decisions · BizOn Land Anthem» — bài hát chủ đề BizOn Land,
+ * phong cách electro-swing, MV 3D dựng trên Bến BizOn 3D.
+ *
+ * Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú. Tệp nhạc do tác giả gửi, đặt trong
+ * app (public/audio/the-symphony-of-decisions.mp3).
+ *
+ * LỜI do tác giả gửi; MỐC CÁC PHẦN lấy từ chương mục MV rồi đối chiếu với bản
+ * thu bằng nhận dạng giọng hát (Whisper). Lời chạy lệch ở phần nào thì sửa
+ * `startMs` của đúng phần đó.
+ */
+export const song: RawSong = {
+  id: "bizon-the-symphony-of-decisions",
+  trackNo: 19,
+  title: "The Symphony of Decisions",
+  subtitle: "BizOn Land Anthem",
+  language: "English · Tiếng Việt",
+  meta: "BizOn Land Anthem · Electro-swing · Anh · Việt",
+  accent: "#c9772f",
+  coverSrc: "video/the-symphony-of-decisions.webp",
+  style: "Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú · electro-swing · MV 3D trên Bến BizOn",
+  audioSrc: "audio/the-symphony-of-decisions.mp3",
+  durationMs: 243240,
+  sections: [
+    {
+      id: "welcome",
+      label: "Đoạn nói",
+      startMs: 0,
+      endMs: 21000,
+      lines: [
+        "Ladies and gentlemen, welcome to BizOn Land!",
+        "Today's reality check:",
+        "A diploma is just paper, darling.",
+        "Execution is an achievement!",
+        "And apparently, some people collect certificates...",
+        "Instead of making real business decisions!",
+      ],
+    },
+    {
+      id: "verse1",
+      label: "Khổ 1",
+      startMs: 30000,
+      lines: [
+        "Mười năm ôm sách dày",
+        "Tưởng đời như trang giấy bay",
+        "Ra khơi gặp sóng trào",
+        "Mặt mày sao xao xuyến nao!",
+        "Người khen ta rất tài",
+        "Bằng to treo cao ngất ngây",
+        "Nhưng khi thua lỗ rồi",
+        "Thì ngồi than thân trách ai?",
+      ],
+    },
+    {
+      id: "rap1",
+      label: "Rap",
+      startMs: 46000,
+      lines: [
+        "You talk about Porter, you talk about scale,",
+        "First drop in the market and your ship starts to fail!",
+        "Shiny PowerPoint, zero real cash,",
+        "Ten fancy slides won't survive the market crash!",
+        "You want a medal for the time you spent in class?",
+        "Wake up, darling, let the fantasy pass!",
+      ],
+    },
+    {
+      id: "chorus1",
+      label: "Điệp khúc",
+      startMs: 58000,
+      lines: [
+        "Học kinh doanh là chơi thật",
+        "Chơi bằng từng quyết định!",
+        "Thương trường không dọn sẵn",
+        "Những lời khen ngợi đâu!",
+        "Đọc trăm pho sách dày",
+        "Vẫn hoài chưa lớn khôn",
+        "Nói hay nhưng không làm",
+        "Thì thành công ở đâu?",
+        "Hỡi ai ơi tỉnh lại",
+        "Bằng cấp chỉ là giấy thôi!",
+        "Bản lĩnh nơi thương trường",
+        "Mới là người chiến thắng!",
+      ],
+    },
+    {
+      id: "news",
+      label: "Bản tin nóng",
+      startMs: 82000,
+      endMs: 96500,
+      lines: [
+        "Breaking news!",
+        "The market has officially confirmed:",
+        "Having an MBA is NOT a guarantee for positive cash flow!",
+        "We apologize for any inconvenience this may cause to your fragile ego!",
+      ],
+    },
+    {
+      id: "verse2",
+      label: "Khổ 2",
+      startMs: 97000,
+      lines: [
+        "Miệng luôn luôn bảo rằng",
+        "Mình là ngôi sao sáng tươi",
+        "Gặp khi cơn sóng tràn",
+        "Dòng tiền bay theo gió sương",
+        "Bảo nhân viên cảm ơn",
+        "Vì mình cho manh áo cơm",
+        "Thực thi không đến nơi",
+        "Đổ thừa cho cả thế gian!",
+      ],
+    },
+    {
+      id: "rap2",
+      label: "Rap",
+      startMs: 112000,
+      lines: [
+        "You burn through the seed round, blame it on the crew,",
+        "Act like paying wages is a favor from you!",
+        "You want the CEO title, the private jet dream,",
+        "While your balance sheet is sinking downstream!",
+        "No empathy, no strategy, just vanity and pride,",
+        "Running from the truth that you're trying to hide!",
+      ],
+    },
+    {
+      id: "chorus2",
+      label: "Điệp khúc 2",
+      startMs: 125000,
+      endMs: 149500,
+      lines: [
+        "Học kinh doanh là chơi thật",
+        "Chơi bằng từng quyết định!",
+        "Thương trường không dọn sẵn",
+        "Những lời khen ngợi đâu!",
+        "Đọc trăm pho sách dày",
+        "Vẫn hoài chưa lớn khôn",
+        "Nói hay nhưng không làm",
+        "Thì thành công ở đâu?",
+        "Hỡi ai ơi tỉnh lại",
+        "Bằng cấp chỉ là giấy thôi!",
+        "Bản lĩnh nơi thương trường",
+        "Mới là người chiến thắng!",
+      ],
+    },
+    {
+      id: "quiz",
+      label: "Câu đố thực tế",
+      startMs: 150000,
+      endMs: 175000,
+      lines: [
+        "Welcome to the reality quiz:",
+        "Question one: Does textbook theory guarantee your win?",
+        "Absolutely not!",
+        "Question two: Can a slide deck save a sinking firm?",
+        "Please check your bank account!",
+        "Where do you test your real-world spine?",
+        "BizOn Land, on the frontline!",
+      ],
+    },
+    {
+      id: "bridge",
+      label: "Cầu nối",
+      startMs: 175000,
+      lines: [
+        "Từ Bến Phù Sa lộng gió",
+        "Cầm hộ chiếu bước ra khơi",
+        "Thương trường đâu phải giấc mơ",
+        "Ai dám làm mới làm nên!",
+      ],
+    },
+    {
+      id: "final",
+      label: "Điệp khúc cuối",
+      startMs: 191000,
+      lines: [
+        "Học kinh doanh là chơi thật",
+        "Chơi bằng từng quyết định!",
+        "Tấm bằng không tự biến",
+        "Cậu thành một vĩ nhân!",
+        "Thêm tuổi đời già đi",
+        "Chẳng làm ta khôn lớn",
+        "Chính quyết định hôm nay",
+        "Mới làm nên người đứng đầu!",
+      ],
+    },
+    {
+      id: "outro",
+      label: "Lời kết",
+      startMs: 207000,
+      endMs: 225000,
+      lines: [
+        "And one final announcement from Je m'appelle Hương:",
+        "If your greatest achievement is just memorizing theory...",
+        "Congratulations, darling!",
+        "You've successfully experienced the passage of time!",
+        "Hahaha!",
+      ],
+    },
+  ],
+};

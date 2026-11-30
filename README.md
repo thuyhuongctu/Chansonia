@@ -32,7 +32,7 @@ Vietnamese history games.
 | **Web** | [chansonia.jemappellehuong.com/app/](https://chansonia.jemappellehuong.com/app/). The root address forwards to the app and opens its **About** screen. Redeployed on every push to `main`. |
 | **Android** | Capacitor project in `android/`, shipped to Google Play as an `.aab` (`com.jemappellehuong.songbook`, v1.2.0). |
 | **iOS** | Capacitor project in `ios/`, ready for Xcode, TestFlight and the App Store. |
-| **Library** | 5 collections · 36 songs · 19 videos |
+| **Library** | 5 collections · 37 songs · 19 videos |
 | **Interface** | English by default, Vietnamese and French one tap away |
 | **Privacy** | No account, no backend, no analytics, no tracking |
 

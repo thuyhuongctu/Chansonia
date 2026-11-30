@@ -5,6 +5,7 @@
  */
 export const NEW_RELEASES: Record<string, string> = {
   // Bài hát
+  "bizon-the-symphony-of-decisions": "2026-11-30",
   "bizon-fijord-moonlight": "2026-11-20",
   "nhanh-xuan-ben-cua-so": "2026-11-18",
   "we-create-tomorrow": "2026-11-16",

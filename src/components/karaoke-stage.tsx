@@ -436,13 +436,13 @@ function SongCredits() {
       "DOI",
       <a
         key="doi"
-        href={`https://doi.org/${col.doi}`}
+        href={`https://doi.org/${song.doi ?? col.doi}`}
         target="_blank"
         rel="noreferrer noopener"
         className="inline-flex items-center gap-1 tabular-nums underline decoration-line underline-offset-2 hover:text-accent"
         data-credits-doi
       >
-        {col.doi}
+        {song.doi ?? col.doi}
         <ArrowUpRight className="size-3.5" aria-hidden />
       </a>,
     ],

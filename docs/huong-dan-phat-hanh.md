@@ -15,7 +15,7 @@ nên máy khác chỉ cho ra tệp chưa ký, CH Play không nhận.
 | Package name | `com.jemappellehuong.songbook` |
 | Phiên bản | 1.4.0 (versionCode 6) |
 | minSdk / targetSdk | 24 / 36 |
-| Số bài | 36 bài · 19 video trong 5 bộ sưu tập (nhạc ngoài album phát trực tuyến) |
+| Số bài | 37 bài · 19 video trong 5 bộ sưu tập (nhạc ngoài album phát trực tuyến) |
 | Kích thước `.aab` | ~11 MB bản trực tuyến · ~37 MB bản offline |
 
 **versionCode 4 đã dùng rồi.** Ngày 24/11/2026 kênh thử nghiệm khép kín Alpha đã

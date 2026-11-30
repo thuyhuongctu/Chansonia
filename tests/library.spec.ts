@@ -274,3 +274,11 @@ test("«Ngọn hải đăng soi đường» có ảnh bìa riêng, cả ở tran
   const res = await page.request.get("/b/bizon-fijord-moonlight/cover.jpg");
   expect(res.headers()["content-type"]).toContain("image/jpeg");
 });
+
+test("«The Symphony of Decisions»: bài mới của BizOnland, lời chạy theo nhạc, có lời dịch và DOI riêng", async ({ page }) => {
+  await page.goto("/?bai=bizon-the-symphony-of-decisions");
+  await expect(page.locator("[data-screen-title]")).toHaveText("The Symphony of Decisions");
+  await expect(page.locator(".lyric-line").first()).toContainText("Ladies and gentlemen, welcome to BizOn Land!");
+  await expect(page.locator("[data-translation]").first()).toHaveText("Ten years hugging thick textbooks");
+  await expect(page.locator("[data-credits-doi]")).toHaveAttribute("href", "https://doi.org/10.5281/zenodo.21592241");
+});

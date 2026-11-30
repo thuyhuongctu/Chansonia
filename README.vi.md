@@ -32,7 +32,7 @@ của hai game lịch sử Việt Nam.
 | **Web** | [chansonia.jemappellehuong.com/app/](https://chansonia.jemappellehuong.com/app/). Địa chỉ gốc chuyển thẳng vào app và mở màn hình **Giới thiệu**. Tự triển khai lại mỗi lần đẩy lên `main`. |
 | **Android** | Dự án Capacitor trong `android/`, nộp lên Google Play dạng `.aab` (`com.jemappellehuong.songbook`, v1.2.0). |
 | **iOS** | Dự án Capacitor trong `ios/`, sẵn sàng mở bằng Xcode, gửi TestFlight và App Store. |
-| **Thư viện** | 5 bộ sưu tập · 36 bài · 19 video |
+| **Thư viện** | 5 bộ sưu tập · 37 bài · 19 video |
 | **Giao diện** | Mặc định tiếng Anh, chuyển tiếng Việt và tiếng Pháp bằng một nút |
 | **Quyền riêng tư** | Không tài khoản, không máy chủ, không thống kê, không theo dõi |
 
