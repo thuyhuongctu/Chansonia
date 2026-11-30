@@ -28,6 +28,7 @@ import { song as nuocNamSong } from "@/songs/games/trong-toi-co-mot-nuoc-nam";
 import { song as cungDiSong } from "@/songs/kinhte-chung-ta-cung-di";
 import { song as tomorrowSong } from "@/songs/kinhte-we-create-tomorrow";
 import { song as nhanhXuanSong } from "@/songs/huong-nhanh-xuan-ben-cua-so";
+import { song as symphonySong } from "@/songs/bizon-the-symphony-of-decisions";
 
 export type CollectionId = "huong" | "bizon" | "maida" | "suviet" | "kinhte";
 
@@ -315,6 +316,8 @@ const BIZON_COLLECTION: Collection = {
       // Ảnh bìa MV đất sét 3D «Southern Horizons · The Guiding Light»
       coverSrc: "art/ngon-hai-dang-southern-horizons.webp",
     },
+    // Lời chạy theo nhạc; DOI của «BizOn Bật Nghiệp» theo mô tả của tác giả
+    compile({ ...symphonySong, doi: "10.5281/zenodo.21592241" }),
   ],
   videos: [
     {
@@ -388,6 +391,14 @@ const BIZON_COLLECTION: Collection = {
       duration: "4:20",
       youtube: "7terx4NQUU4",
       poster: "video/southern-horizons.webp",
+    },
+    {
+      id: "bizon-mv-the-symphony-of-decisions",
+      title: "The Symphony of Decisions · BizOn Land Anthem",
+      meta: "MV 3D · Bến BizOn 3D · Anh · Việt · YouTube",
+      duration: "4:04",
+      youtube: "DHpSuNHmZEM",
+      poster: "video/the-symphony-of-decisions.webp",
     },
   ],
 };
