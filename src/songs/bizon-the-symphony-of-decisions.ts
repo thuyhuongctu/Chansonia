@@ -4,8 +4,8 @@ import type { RawSong } from "@/lib/catalog";
  * «The Symphony of Decisions · BizOn Land Anthem» — bài hát chủ đề BizOn Land,
  * phong cách electro-swing, MV 3D dựng trên Bến BizOn 3D.
  *
- * Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú. Tệp nhạc do tác giả gửi, đặt trong
- * app (public/audio/the-symphony-of-decisions.mp3).
+ * Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú. Tệp nhạc do tác giả gửi, đặt ở
+ * bizonland.com/assets/audio/ (kho BizOn) và phát thẳng từ đó như các bài BizOn khác.
  *
  * LỜI do tác giả gửi; MỐC CÁC PHẦN lấy từ chương mục MV rồi đối chiếu với bản
  * thu bằng nhận dạng giọng hát (Whisper). Lời chạy lệch ở phần nào thì sửa
@@ -21,7 +21,7 @@ export const song: RawSong = {
   accent: "#c9772f",
   coverSrc: "video/the-symphony-of-decisions.webp",
   style: "Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú · electro-swing · MV 3D trên Bến BizOn",
-  audioSrc: "audio/the-symphony-of-decisions.mp3",
+  audioSrc: "https://bizonland.com/assets/audio/the-symphony-of-decisions.mp3",
   durationMs: 243240,
   sections: [
     {
