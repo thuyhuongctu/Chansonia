@@ -21,7 +21,7 @@ export const song: RawSong = {
   accent: "#c9772f",
   coverSrc: "video/the-symphony-of-decisions.webp",
   style: "Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú · electro-swing · MV 3D trên Bến BizOn",
-  audioSrc: "https://bizonland.com/assets/audio/the-symphony-of-decisions.mp3",
+  audioSrc: "https://bizonland.com/assets/audio/symphony-of-decisions.mp3",
   durationMs: 243240,
   sections: [
     {
