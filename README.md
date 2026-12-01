@@ -290,7 +290,7 @@ cd android && ./gradlew bundleRelease
 | | |
 |---|---|
 | Application ID | `com.jemappellehuong.songbook` |
-| Version | 1.4.0 (versionCode 6) |
+| Version | 1.4.1 (versionCode 7) |
 | min / target SDK | 24 / 36 |
 | Toolchain | JDK 21, Android SDK platform 36, build-tools 36.0.0 |
 

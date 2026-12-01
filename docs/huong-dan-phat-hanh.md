@@ -13,7 +13,7 @@ nên máy khác chỉ cho ra tệp chưa ký, CH Play không nhận.
 |---|---|
 | Tên hiển thị | Chansonia |
 | Package name | `com.jemappellehuong.songbook` |
-| Phiên bản | 1.4.0 (versionCode 6) |
+| Phiên bản | 1.4.1 (versionCode 7) |
 | minSdk / targetSdk | 24 / 36 |
 | Số bài | 37 bài · 20 video trong 5 bộ sưu tập (nhạc ngoài album phát trực tuyến) |
 | Kích thước `.aab` | ~11 MB bản trực tuyến · ~37 MB bản offline |
@@ -27,6 +27,10 @@ nhận một bản dựng lại từ commit `24bc591` mang versionCode 4, versio
 sưu tập, trang album, màn hình nghe lớn), lời dịch tiếng Anh, thông tin bài hát,
 ảnh câu hát, chuyển bài mượt, phát lên loa/TV. Nâng lên 6 để chắc chắn không
 trùng mã 5 nếu đã từng tải bản 1.3.0 lên Play.
+
+**Bản 1.4.1 mang versionCode 7** (01/12/2026): thêm bài và MV «The Symphony of
+Decisions · BizOn Land Anthem» (nhạc nằm sẵn trong app, `public/media/`), ảnh bìa
+«Ngọn hải đăng soi đường», bỏ liên kết GitHub ở trang nghệ sĩ.
 
 **Package name không đổi được sau khi đã phát hành.** Nếu muốn tên khác thì phải
 đổi ngay bây giờ, trước lần nộp đầu tiên.
