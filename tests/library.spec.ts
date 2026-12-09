@@ -178,6 +178,34 @@ test.describe("Thư viện", () => {
     await expect.poll(paper).toBe(sang);
   });
 
+  test("bảng màu mặc định là Aqua, chọn được Đất sét và nhớ sau khi tải lại", async ({ page }) => {
+    await openApp(page);
+
+    const token = () =>
+      page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--paper").trim().toLowerCase());
+    const paper = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+
+    await page.getByRole("button", { name: "Cài đặt" }).click();
+    await page.locator('[data-theme-option="light"]').click();
+    await expect.poll(token, { message: "nền sáng mặc định phải là giấy Aqua" }).toBe("#f2f9f9");
+    await expect(page.locator('[data-palette-option="aqua"]')).toHaveAttribute("aria-pressed", "true");
+    const aqua = await paper();
+
+    await page.locator('[data-palette-option="dat-set"]').click();
+    await expect.poll(token, { message: "chọn Đất sét thì về giấy kem cũ" }).toBe("#f6f1e7");
+    await expect.poll(paper).not.toBe(aqua);
+    await expect(page.locator("html")).toHaveAttribute("data-bang-mau", "dat-set");
+
+    await page.reload();
+    await expect(page.locator("html")).toHaveAttribute("data-bang-mau", "dat-set");
+    await expect.poll(token).toBe("#f6f1e7");
+
+    await page.getByRole("button", { name: "Cài đặt" }).click();
+    await page.locator('[data-palette-option="aqua"]').click();
+    await expect(page.locator("html")).not.toHaveAttribute("data-bang-mau", /.+/);
+    await expect.poll(token).toBe("#f2f9f9");
+  });
+
   test("bộ sưu tập Vân Đồn 3D có bài hát của game, lời chạy theo từng phần", async ({ page }) => {
     await openApp(page);
     // Nhạc phát trực tuyến; ở đây chỉ kiểm giao diện, không cần mạng.

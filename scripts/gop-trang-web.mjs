@@ -38,7 +38,7 @@ writeFileSync(
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Chansonia: songs, lyrics and films by Je m'appelle Hương</title>
     <meta name="description" content="Chansonia: listen to Je m'appelle Hương, BizOnland, M-AIDA and history-game songs with word-by-word lyrics, watch the music videos, install it as an app." />
-    <meta name="theme-color" content="#17130f" />
+    <meta name="theme-color" content="#0b1c1e" />
     <link rel="icon" type="image/png" sizes="192x192" href="./app/icons/icon-192.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="./app/icons/favicon-32.png" />
     <link rel="icon" type="image/svg+xml" href="./app/favicon.svg" />

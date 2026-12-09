@@ -1,13 +1,84 @@
 @import "tailwindcss";
 
 /* ══════════════════════════════════════════════════════════════════════
-   BẢNG MÀU "ĐẤT SÉT" — cùng một bộ token với trang songbook cá nhân
-   (jemappellehuong.com/music.html).
-   Mặc định là giấy sáng; chuyển tối theo cài đặt hệ thống, hoặc theo
-   thuộc tính data-theme trên thẻ <html> khi người dùng tự chọn.
+   BẢNG MÀU — mặc định là «Aqua» (màu của năm 2027 PANTONE 14-4812 Aqua Splash,
+   #85ced1 gần đúng), cùng bộ với bizonland.com và jemappellehuong.com.
+   «Đất sét» (bảng cũ, cùng token với jemappellehuong.com/music.html) vẫn chọn
+   được trong Cài đặt: thuộc tính data-bang-mau="dat-set" trên thẻ <html>.
+   Sáng/tối theo cài đặt hệ thống, hoặc theo data-theme khi người dùng tự chọn.
    ══════════════════════════════════════════════════════════════════════ */
 
 :root {
+  --paper: #f2f9f9;
+  --surface: #ffffff;
+  --sunk: #e2f2f2;
+  --ink: #0f2e30;
+  /* Đo tương phản WCAG 2.2 (≥ 4,5:1): chữ phụ #4a6668 trên giấy/nổi/lõm 5,81/6,19/5,37;
+     #56716f 4,94/5,27/4,57; nhấn #0e6a6f 5,95/6,34/5,5; chữ trắng trên nhấn 6,34. */
+  --muted: #4a6668;
+  --subtle: #56716f;
+  --line: #cbe5e5;
+  --accent: #0e6a6f;
+  --accent-2: #a74e31;
+  --accent-soft: #d9efef;
+  --on-accent: #ffffff;
+  --gold: #b8842c;
+  --shadow: 0 1px 1px rgba(15, 46, 48, 0.05), 0 10px 22px rgba(15, 46, 48, 0.09);
+  --shadow-lift: 0 2px 3px rgba(15, 46, 48, 0.07), 0 18px 34px rgba(15, 46, 48, 0.14);
+  --press: inset 0 2px 0 rgba(255, 255, 255, 0.72), inset 0 -2px 0 rgba(15, 46, 48, 0.06);
+  --wash-opacity: 0.055;
+  --map-opacity: 0.075;
+  --map-color: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0b1c1e;
+    --surface: #10272a;
+    --sunk: #081517;
+    --ink: #e4f2f2;
+  /* Chữ phụ #9dbdbe 8,72/7,77/9,25; #8fb0b1 ≥ 6,7; nhấn #85ced1 ≥ 8,7; chữ #062a30 trên nhấn 8,5. */
+    --muted: #9dbdbe;
+    --subtle: #8fb0b1;
+    --line: #1f3e41;
+    --accent: #85ced1;
+    --accent-2: #e08055;
+    --accent-soft: #143235;
+    --on-accent: #062a30;
+    --gold: #d6a24e;
+    --shadow: 0 1px 1px rgba(0, 0, 0, 0.4), 0 10px 24px rgba(0, 0, 0, 0.42);
+    --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.45), 0 18px 36px rgba(0, 0, 0, 0.5);
+    --press: inset 0 2px 0 rgba(200, 240, 240, 0.06), inset 0 -2px 0 rgba(0, 0, 0, 0.28);
+    --wash-opacity: 0.085;
+    --map-opacity: 0.11;
+    --map-color: var(--accent);
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper: #0b1c1e;
+  --surface: #10272a;
+  --sunk: #081517;
+  --ink: #e4f2f2;
+  /* Chữ phụ #9dbdbe 8,72/7,77/9,25; #8fb0b1 ≥ 6,7; nhấn #85ced1 ≥ 8,7; chữ #062a30 trên nhấn 8,5. */
+  --muted: #9dbdbe;
+  --subtle: #8fb0b1;
+  --line: #1f3e41;
+  --accent: #85ced1;
+  --accent-2: #e08055;
+  --accent-soft: #143235;
+  --on-accent: #062a30;
+  --gold: #d6a24e;
+  --shadow: 0 1px 1px rgba(0, 0, 0, 0.4), 0 10px 24px rgba(0, 0, 0, 0.42);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.45), 0 18px 36px rgba(0, 0, 0, 0.5);
+  --press: inset 0 2px 0 rgba(200, 240, 240, 0.06), inset 0 -2px 0 rgba(0, 0, 0, 0.28);
+  --wash-opacity: 0.085;
+  --map-opacity: 0.11;
+  --map-color: var(--accent);
+}
+
+/* ── Đất sét: khối sau cùng độ ưu tiên nên thắng Aqua ─────────────────── */
+:root[data-bang-mau="dat-set"] {
   --paper: #f6f1e7;
   --surface: #fffcf5;
   --sunk: #efe8dc;
@@ -27,10 +98,11 @@
   --press: inset 0 2px 0 rgba(255, 255, 255, 0.72), inset 0 -2px 0 rgba(120, 85, 60, 0.06);
   --wash-opacity: 0.055;
   --map-opacity: 0.075;
+  --map-color: var(--accent-2);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root[data-bang-mau="dat-set"]:not([data-theme="light"]) {
     --paper: #17130f;
     --surface: #201914;
     --sunk: #120e0b;
@@ -48,10 +120,11 @@
     --press: inset 0 2px 0 rgba(255, 255, 255, 0.05), inset 0 -2px 0 rgba(0, 0, 0, 0.28);
     --wash-opacity: 0.085;
     --map-opacity: 0.11;
+    --map-color: var(--accent-2);
   }
 }
 
-:root[data-theme="dark"] {
+:root[data-bang-mau="dat-set"][data-theme="dark"] {
   --paper: #17130f;
   --surface: #201914;
   --sunk: #120e0b;
@@ -69,6 +142,7 @@
   --press: inset 0 2px 0 rgba(255, 255, 255, 0.05), inset 0 -2px 0 rgba(0, 0, 0, 0.28);
   --wash-opacity: 0.085;
   --map-opacity: 0.11;
+  --map-color: var(--accent-2);
 }
 
 /* `inline` để Tailwind giữ nguyên var() — nhờ vậy đổi chủ đề sáng/tối chỉ cần
@@ -500,7 +574,7 @@ input[type="search"]::-webkit-search-decoration {
   left: -6%;
   width: min(120vw, 620px);
   aspect-ratio: 289 / 321;
-  color: var(--accent-2);
+  color: var(--map-color, var(--accent-2));
   opacity: var(--map-opacity);
   transform-origin: 40% 50%;
   transform: rotateX(16deg) rotateY(-16deg) rotateZ(-4deg);

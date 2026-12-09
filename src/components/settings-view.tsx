@@ -3,7 +3,7 @@ import { Monitor, Moon, Sun } from "lucide-react";
 import { RefreshButton, ScreenHeader } from "@/components/header";
 import { WorldClock } from "@/components/world-clock";
 import { LANGS, LANG_NAMES, useLang, useT } from "@/lib/i18n";
-import { useTheme, type Theme } from "@/lib/theme";
+import { usePalette, useTheme, type Palette, type Theme } from "@/lib/theme";
 import { LYRIC_SCALES, useDisplay } from "@/lib/display-prefs";
 import { cn } from "@/lib/utils";
 
@@ -24,6 +24,7 @@ export function SettingsView() {
           </Group>
           <Group title={t("Giao diện")}>
             <ThemePicker />
+            <PalettePicker />
           </Group>
           <Group title={t("Lời bài hát")}>
             <LyricSizePicker />
@@ -124,6 +125,25 @@ function ThemePicker() {
       {items.map(([value, label, icon]) => (
         <Option key={value} active={theme === value} onClick={() => setTheme(value)} data-theme-option={value}>
           {icon}
+          {label}
+        </Option>
+      ))}
+    </Segmented>
+  );
+}
+
+function PalettePicker() {
+  const { palette, setPalette } = usePalette();
+  const { t } = useT();
+  const items: [Palette, string, string][] = [
+    ["aqua", t("Aqua"), "#85ced1"],
+    ["dat-set", t("Đất sét"), "#a74e31"],
+  ];
+  return (
+    <Segmented label={t("Bảng màu")}>
+      {items.map(([value, label, swatch]) => (
+        <Option key={value} active={palette === value} onClick={() => setPalette(value)} data-palette-option={value}>
+          <span className="size-3.5 rounded-full border border-line" style={{ background: swatch }} aria-hidden />
           {label}
         </Option>
       ))}

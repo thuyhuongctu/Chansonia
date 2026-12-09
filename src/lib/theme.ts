@@ -74,3 +74,48 @@ export function useTheme() {
 
   return { theme, resolved, setTheme };
 }
+
+/**
+ * Bảng màu — «Aqua» (mặc định, cùng bộ với bizonland.com) hoặc «Đất sét» (bảng cũ).
+ * Độc lập với sáng/tối. Chọn «Đất sét» thì ghi localStorage và đặt
+ * data-bang-mau="dat-set" trên thẻ <html>; styles.css đổi token theo thuộc tính đó.
+ */
+export type Palette = "aqua" | "dat-set";
+
+const PALETTE_KEY = "chansonia-bang-mau";
+
+export function readPalette(): Palette {
+  try {
+    if (localStorage.getItem(PALETTE_KEY) === "dat-set") return "dat-set";
+  } catch {
+    /* localStorage bị chặn — dùng mặc định */
+  }
+  return "aqua";
+}
+
+export function applyPalette(palette: Palette) {
+  const root = document.documentElement;
+  if (palette === "dat-set") root.setAttribute("data-bang-mau", "dat-set");
+  else root.removeAttribute("data-bang-mau");
+}
+
+export function usePalette() {
+  const [palette, setPaletteState] = useState<Palette>(readPalette);
+
+  useEffect(() => {
+    applyPalette(palette);
+    syncThemeColor();
+  }, [palette]);
+
+  function setPalette(next: Palette) {
+    setPaletteState(next);
+    try {
+      if (next === "dat-set") localStorage.setItem(PALETTE_KEY, next);
+      else localStorage.removeItem(PALETTE_KEY);
+    } catch {
+      /* không ghi được thì vẫn đổi trong phiên này */
+    }
+  }
+
+  return { palette, setPalette };
+}

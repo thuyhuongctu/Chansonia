@@ -10,7 +10,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f1e7" />
+    <meta name="theme-color" content="#f2f9f9" />
     <!-- Cài lên màn hình chính như một ứng dụng. Đường dẫn dùng dạng tương đối để
          chạy được cả khi đặt trong thư mục con (GitHub Pages) lẫn từ đĩa. -->
     <link rel="manifest" href="./manifest.webmanifest" />
@@ -50,11 +50,14 @@
   </head>
   <body>
     <script>
-      // Đặt chủ đề sáng/tối trước khi vẽ trang để không bị nháy màu.
+      // Đặt chủ đề sáng/tối và bảng màu trước khi vẽ trang để không bị nháy màu.
       try {
         var t = localStorage.getItem("chansonia-theme");
         if (t === "light" || t === "dark")
           document.documentElement.setAttribute("data-theme", t);
+        // Bảng màu: mặc định Aqua; chỉ gắn thuộc tính khi người dùng chọn «Đất sét».
+        if (localStorage.getItem("chansonia-bang-mau") === "dat-set")
+          document.documentElement.setAttribute("data-bang-mau", "dat-set");
       } catch (e) {}
     </script>
     <div id="root"></div>
