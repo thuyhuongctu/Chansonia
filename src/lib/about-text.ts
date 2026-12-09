@@ -29,8 +29,8 @@ export const T: Record<Lang, Dict> = {
     "stat.videos": "MV",
     "stat.collections": "bộ sưu tập",
     "stat.langs": "ngôn ngữ",
-    "col.kicker": "Bốn bộ sưu tập",
-    "col.title": "Một thư viện, bốn câu chuyện",
+    "col.kicker": "Năm bộ sưu tập",
+    "col.title": "Một thư viện, năm câu chuyện",
     "col.lead":
       "Mỗi bộ sưu tập có danh sách Bài hát và MV riêng. Bấm vào để mở thẳng trong app.",
     "col.huong.desc":
@@ -96,8 +96,8 @@ export const T: Record<Lang, Dict> = {
     "stat.videos": "music videos",
     "stat.collections": "collections",
     "stat.langs": "languages",
-    "col.kicker": "Four collections",
-    "col.title": "One library, four stories",
+    "col.kicker": "Five collections",
+    "col.title": "One library, five stories",
     "col.lead": "Each collection has its own songs and music videos. Open one straight in the app.",
     "col.huong.desc":
       "The album «La lampe, le fleuve et les couleurs», a mini song-cycle about absence, growing up and dreams that change their brush, plus two singles.",
@@ -163,8 +163,8 @@ export const T: Record<Lang, Dict> = {
     "stat.videos": "clips",
     "stat.collections": "collections",
     "stat.langs": "langues",
-    "col.kicker": "Quatre collections",
-    "col.title": "Une bibliothèque, quatre histoires",
+    "col.kicker": "Cinq collections",
+    "col.title": "Une bibliothèque, cinq histoires",
     "col.lead": "Chaque collection a ses chansons et ses clips. Ouvrez-la directement dans l'app.",
     "col.huong.desc":
       "L'album «La lampe, le fleuve et les couleurs», un mini cycle de chansons sur l'absence, le fait de grandir et les rêves qui changent de pinceau, et deux singles.",
