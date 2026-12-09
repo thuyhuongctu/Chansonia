@@ -9,8 +9,8 @@
   "id": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#17130f",
-  "theme_color": "#f6f1e7",
+  "background_color": "#0b1c1e",
+  "theme_color": "#f2f9f9",
   "categories": [
     "music",
     "entertainment"
