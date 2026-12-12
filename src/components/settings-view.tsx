@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Monitor, Moon, Sun } from "lucide-react";
 import { RefreshButton, ScreenHeader } from "@/components/header";
 import { WorldClock } from "@/components/world-clock";
+import { PlayStoreLink } from "@/components/play-store-link";
 import { LANGS, LANG_NAMES, useLang, useT } from "@/lib/i18n";
 import { usePalette, useTheme, type Palette, type Theme } from "@/lib/theme";
 import { LYRIC_SCALES, useDisplay } from "@/lib/display-prefs";
@@ -41,6 +42,7 @@ export function SettingsView() {
               </div>
               <RefreshButton />
             </div>
+            <PlayStoreLink variant="row" />
           </Group>
         </div>
       </div>

@@ -67,6 +67,8 @@ const UI: Record<string, Row> = {
   "Đất sét": { en: "Clay", fr: "Argile" },
   "Giờ Việt Nam và giờ Pháp": { en: "Time in Vietnam and France", fr: "Heure au Vietnam et en France" },
   "Ứng dụng": { en: "App", fr: "Application" },
+  "Tải app trên Google Play": { en: "Get it on Google Play", fr: "Disponible sur Google Play" },
+  "Cài Chansonia lên điện thoại Android": { en: "Install Chansonia on your Android phone", fr: "Installez Chansonia sur votre téléphone Android" },
   "Tải bản mới nhất, giữ bài đang nghe": { en: "Get the latest version, keep your place", fr: "Charger la dernière version, sans perdre l’écoute" },
   "Quay lại": { en: "Back", fr: "Retour" },
   "Ngôn ngữ": { en: "Language", fr: "Langue" },

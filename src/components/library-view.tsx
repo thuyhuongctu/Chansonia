@@ -18,6 +18,7 @@ import { usePlayer } from "@/lib/player-store";
 import { cn, normalizeVi } from "@/lib/utils";
 import { translateData, useT } from "@/lib/i18n";
 import { isNew, newIds } from "@/lib/new-releases";
+import { PlayStoreLink } from "@/components/play-store-link";
 
 /** Phần chữ tìm được của mỗi bài: tên, dòng phụ và cả lời hát (nếu có). */
 const SONG_TEXT = new Map<string, string>(
@@ -213,6 +214,7 @@ export function LibraryView() {
 
           {tab === "songs" || tab === "videos" ? <AboutCollection col={col} /> : null}
           <AboutLink />
+          <PlayStoreLink />
           <DoiLink />
         </div>
 
