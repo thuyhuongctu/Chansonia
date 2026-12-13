@@ -71,6 +71,7 @@ test.describe("Giới thiệu", () => {
       bizon: "10.5281/zenodo.23325489",
       maida: "10.5281/zenodo.21850575",
       suviet: "10.5281/zenodo.21850564",
+      gravity: "10.5281/zenodo.23307832",
     };
     for (const [id, doi] of Object.entries(expected)) {
       const box = page.locator(`[data-about] [data-collection-links="${id}"]`);

@@ -1,6 +1,6 @@
 /**
  * ╔══════════════════════════════════════════════════════════════════════╗
- * ║  THƯ VIỆN — các bộ sưu tập: Hương · BizOnland · M-AIDA · nhạc game    ║
+ * ║  THƯ VIỆN — Hương · BizOnland · M-AIDA · nhạc game · Gravity Lab      ║
  * ╚══════════════════════════════════════════════════════════════════════╝
  *
  * Mỗi bộ sưu tập có hai danh sách: Bài hát và Video. Mục Video chủ yếu nhận
@@ -29,8 +29,10 @@ import { song as cungDiSong } from "@/songs/kinhte-chung-ta-cung-di";
 import { song as tomorrowSong } from "@/songs/kinhte-we-create-tomorrow";
 import { song as nhanhXuanSong } from "@/songs/huong-nhanh-xuan-ben-cua-so";
 import { song as symphonySong } from "@/songs/bizon-the-symphony-of-decisions";
+import { song as gravityViSong } from "@/songs/gravity-tu-mot-qua-tao-roi";
+import { song as gravityEnSong } from "@/songs/gravity-from-an-apple-to-the-stars";
 
-export type CollectionId = "huong" | "bizon" | "maida" | "suviet" | "kinhte";
+export type CollectionId = "huong" | "bizon" | "maida" | "suviet" | "kinhte" | "gravity";
 
 /** Một album trong bộ sưu tập (ví dụ mỗi game một album) */
 export type Album = {
@@ -200,6 +202,17 @@ const HUONG: Collection = {
 
     // Đĩa đơn có lời chạy theo nhạc (mốc lấy từ MV) — xem tệp bài hát.
     compile(nhanhXuanSong),
+
+    // Đĩa đơn 13/12/2026, phát từ trang songbook. Chưa có lời trong app: tác giả chưa gửi lời bài hát.
+    extra(
+      "harbor-light",
+      11,
+      "Harbor Light",
+      "Đĩa đơn · Tiếng Việt · R&B ballad",
+      sb("harbor-light.mp3"),
+      "4:53",
+      { accent: "#2f5f7a" },
+    ),
   ],
   videos: [
     {
@@ -552,7 +565,26 @@ const KINHTE: Collection = {
   videos: [],
 };
 
-export const COLLECTIONS: Collection[] = [HUONG, BIZON_COLLECTION, MAIDA, SUVIET, KINHTE];
+/* ── Gravity Lab ─────────────────────────────────────────────────────── */
+
+/**
+ * Bài hát chủ đề của Gravity Lab, hai thứ tiếng — từ kho thuyhuongctu/Gravity-Lab
+ * (Phan Anh Tú, Đỗ Thùy Hương). Lời chạy theo nhạc; nhạc phát từ trang của Gravity Lab.
+ */
+const GRAVITY: Collection = {
+  id: "gravity",
+  short: "Gravity Lab",
+  name: "Gravity Lab",
+  desc: "Bài hát chủ đề của Gravity Lab, tiếng Việt và tiếng Anh",
+  color: "#23606b",
+  art: "art/gravity-lab-apple-compass.webp",
+  link: { label: "Gravity Lab", url: "https://gravity.bizonland.com/" },
+  doi: "10.5281/zenodo.23307832",
+  songs: [compile(gravityViSong), compile(gravityEnSong)],
+  videos: [],
+};
+
+export const COLLECTIONS: Collection[] = [HUONG, BIZON_COLLECTION, MAIDA, SUVIET, KINHTE, GRAVITY];
 
 export const COLLECTION_BY_ID = Object.fromEntries(
   COLLECTIONS.map((c) => [c.id, c]),
