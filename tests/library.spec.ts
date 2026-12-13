@@ -347,6 +347,17 @@ test("«Harbor Light»: đĩa đơn mới của Hương, có lời chạy theo n
     .toBe("https://jemappellehuong.com/assets/audio/harbor-light.mp3");
 });
 
+test("MV «Harbor Light» có trong mục Video của Hương, kèm ảnh bìa riêng; bài hát có ảnh bìa", async ({ page }) => {
+  await openApp(page);
+  // ảnh bìa của bài nằm ngay ở dòng bài hát trong danh sách
+  await expect(page.locator('[data-song-id="harbor-light"] img').first()).toHaveAttribute("src", "art/harbor-light-cover.webp");
+  await page.getByRole("tab", { name: /^Video ·/ }).click();
+  const row = page.locator('[data-video-id="harbor-light-mv"]');
+  await expect(row).toContainText("Harbor Light");
+  await expect(row).toContainText("4:53");
+  await expect(row.locator("img")).toHaveAttribute("src", "video/harbor-light.webp");
+});
+
 test("MV «The Symphony of Decisions» có trong mục Video của BizOnland, kèm ảnh bìa riêng", async ({ page }) => {
   await openApp(page);
   await page.getByRole("tab", { name: "BizOnland", exact: true }).click();

@@ -13,9 +13,9 @@ nên máy khác chỉ cho ra tệp chưa ký, CH Play không nhận.
 |---|---|
 | Tên hiển thị | Chansonia |
 | Package name | `com.jemappellehuong.songbook` |
-| Phiên bản | 1.4.1 (versionCode 7) |
+| Phiên bản | 1.4.2 (versionCode 8) |
 | minSdk / targetSdk | 24 / 36 |
-| Số bài | 37 bài · 20 video trong 5 bộ sưu tập (nhạc ngoài album phát trực tuyến) |
+| Số bài | 40 bài · 21 video trong 6 bộ sưu tập (nhạc ngoài album phát trực tuyến) |
 | Kích thước `.aab` | ~11 MB bản trực tuyến · ~37 MB bản offline |
 
 **versionCode 4 đã dùng rồi.** Ngày 24/11/2026 kênh thử nghiệm khép kín Alpha đã
@@ -31,6 +31,11 @@ trùng mã 5 nếu đã từng tải bản 1.3.0 lên Play.
 **Bản 1.4.1 mang versionCode 7** (01/12/2026): thêm bài và MV «The Symphony of
 Decisions · BizOn Land Anthem» (nhạc nằm sẵn trong app, `public/media/`), ảnh bìa
 «Ngọn hải đăng soi đường», bỏ liên kết GitHub ở trang nghệ sĩ.
+
+**Bản 1.4.2 mang versionCode 8** (13/12/2026): thêm đĩa đơn «Harbor Light» (lời chạy theo nhạc, ảnh bìa,
+MV trên YouTube) và bộ sưu tập Gravity Lab (hai bài, tiếng Việt và tiếng Anh). Nhạc của ba bài này phát
+trực tuyến từ jemappellehuong.com và trang Gravity Lab, không gói trong app. Bản 1.4.1 trên CH Play chưa
+có ba bài này: phải dựng và nộp bản 1.4.2 thì người dùng app Android mới thấy.
 
 **Package name không đổi được sau khi đã phát hành.** Nếu muốn tên khác thì phải
 đổi ngay bây giờ, trước lần nộp đầu tiên.
