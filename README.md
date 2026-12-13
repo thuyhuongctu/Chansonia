@@ -61,11 +61,12 @@ Vietnamese history games.
 
 | Collection | Songs | Videos | Synced lyrics | Source | DOI |
 |---|:-:|:-:|:-:|---|---|
-| **La Maison de Madame Hương** | 10 | 4 | 8 | [jemappellehuong.com](https://jemappellehuong.com/) | [10.5281/zenodo.22003853](https://doi.org/10.5281/zenodo.22003853) |
-| **BizOnland** | 18 | 9 | | [bizonland.com](https://bizonland.com/) | [10.5281/zenodo.23325489](https://doi.org/10.5281/zenodo.23325489) |
+| **La Maison de Madame Hương** | 11 | 4 | 8 | [jemappellehuong.com](https://jemappellehuong.com/) | [10.5281/zenodo.22003853](https://doi.org/10.5281/zenodo.22003853) |
+| **BizOnland** | 19 | 10 | 1 | [bizonland.com](https://bizonland.com/) | [10.5281/zenodo.23325489](https://doi.org/10.5281/zenodo.23325489) |
 | **M-AIDA** | 2 | | | | [10.5281/zenodo.21850575](https://doi.org/10.5281/zenodo.21850575) |
 | **Vietnamese History Game Portal** | 4 | 6 | 4 | [Vietnamese-History-Games](https://games.jemappellehuong.com/) | [10.5281/zenodo.21850564](https://doi.org/10.5281/zenodo.21850564) |
 | **We Create Tomorrow** | 2 | | 2 | [we-create-tomorrow](https://wct.jemappellehuong.com/) | [10.5281/zenodo.22080061](https://doi.org/10.5281/zenodo.22080061) |
+| **Gravity Lab** | 2 | | 2 | [Gravity-Lab](https://gravity.bizonland.com/) | [10.5281/zenodo.23307832](https://doi.org/10.5281/zenodo.23307832) |
 
 The **Vietnamese History Game Portal** collection is split into albums, one per game, each
 with a link to play it: *Van Don – Vietnam’s First Trading Port*, *Bac Hai Dao – Pirates of

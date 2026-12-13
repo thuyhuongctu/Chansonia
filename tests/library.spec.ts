@@ -268,7 +268,7 @@ test.describe("Giao diện quốc tế: thẻ bộ sưu tập và thanh điều 
   test("thẻ bộ sưu tập có ảnh bìa và số bài; thanh dưới có bốn mục", async ({ page }) => {
     await openApp(page);
     const the = page.locator("[data-collection-cards] [role=tab]");
-    await expect(the.first()).toContainText("10 bài");
+    await expect(the.first()).toContainText(`${COUNTS.huong.songs} bài`);
     await expect(page.locator("[data-collection-cards] img").first()).toBeAttached();
     const nav = page.locator("[data-content-nav] [role=tab]");
     await expect(nav).toHaveCount(4);
@@ -309,6 +309,37 @@ test("«The Symphony of Decisions»: bài mới của BizOnland, lời chạy th
   await expect(page.locator(".lyric-line").first()).toContainText("Ladies and gentlemen, welcome to BizOn Land!");
   await expect(page.locator("[data-translation]").first()).toHaveText("Ten years hugging thick textbooks");
   await expect(page.locator("[data-credits-doi]")).toHaveAttribute("href", "https://doi.org/10.5281/zenodo.21592241");
+});
+
+test("bộ Gravity Lab: hai bài chủ đề, lời chạy theo nhạc, có link trang gốc và DOI", async ({ page }) => {
+  await openApp(page);
+  await page.getByRole("tab", { name: "Gravity Lab", exact: true }).click();
+  await expect(page.locator(SONG_ROW)).toHaveCount(COUNTS.gravity.songs);
+  await expect(page.locator('[data-song-id="gravity-tu-mot-qua-tao-roi"]')).toContainText("Từ một quả táo rơi");
+  await expect(page.locator('[data-song-id="gravity-from-an-apple-to-the-stars"]')).toContainText("From an Apple to the Stars");
+  await expect(page.locator('[data-song-id="gravity-tu-mot-qua-tao-roi"] img')).toHaveAttribute("src", "art/gravity-lab-apple-compass.webp");
+
+  await page.goto("/?bai=gravity-tu-mot-qua-tao-roi");
+  await expect(page.locator("[data-screen-title]")).toHaveText("Từ một quả táo rơi");
+  await expect(page.locator(".lyric-line").first()).toContainText("Một quả táo rơi… trong vườn đêm");
+  await expect(page.locator("[data-credits-doi]")).toHaveAttribute("href", "https://doi.org/10.5281/zenodo.23307832");
+
+  await page.goto("/?bai=gravity-from-an-apple-to-the-stars");
+  await expect(page.locator("[data-screen-title]")).toHaveText("From an Apple to the Stars");
+  await expect(page.locator(".lyric-line").first()).toContainText("An apple falls beneath the stars");
+});
+
+test("«Harbor Light»: đĩa đơn mới của Hương, phát từ trang songbook", async ({ page }) => {
+  await openApp(page);
+  const row = page.locator('[data-song-id="harbor-light"]');
+  await row.scrollIntoViewIfNeeded();
+  await expect(row).toContainText("Harbor Light");
+  await page.goto("/?bai=harbor-light");
+  await expect(page.locator("[data-screen-title]")).toHaveText("Harbor Light");
+  await page.getByRole("button", { name: "Phát", exact: true }).first().click();
+  await expect
+    .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))
+    .toBe("https://jemappellehuong.com/assets/audio/harbor-light.mp3");
 });
 
 test("MV «The Symphony of Decisions» có trong mục Video của BizOnland, kèm ảnh bìa riêng", async ({ page }) => {

@@ -11,11 +11,12 @@ export const VIDEO_ROW = "[data-video-id]";
  * này, đừng rải con số ra khắp các tệp kiểm thử.
  */
 export const COUNTS = {
-  huong: { songs: 10, videos: 4 },
+  huong: { songs: 11, videos: 4 },
   bizon: { songs: 19, videos: 10 },
   maida: { songs: 2, videos: 0 },
   suviet: { songs: 4, videos: 6 },
   kinhte: { songs: 2, videos: 0 },
+  gravity: { songs: 2, videos: 0 },
 } as const;
 
 /** Số bài của bộ sưu tập mở sẵn khi vào app (Hương). */

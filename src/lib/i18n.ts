@@ -409,6 +409,19 @@ const DATA: Record<string, Row> = {
   "Lời ký tên": { en: "Signature", fr: "Signature" },
   "Bài hát của Cổng Trò Chơi Sử Việt": { en: "Song of the Vietnamese History Game Portal", fr: "Chanson du portail de jeux d'histoire du Viêt Nam" },
   "Lời và nhạc: Đỗ Thùy Hương": { en: "Words & music: Đỗ Thùy Hương", fr: "Paroles et musique : Đỗ Thùy Hương" },
+  // Gravity Lab và «Harbor Light» (13/12/2026)
+  "Bài hát chủ đề của Gravity Lab, tiếng Việt và tiếng Anh": {
+    en: "The Gravity Lab theme song, in Vietnamese and English",
+    fr: "La chanson-thème de Gravity Lab, en vietnamien et en anglais",
+  },
+  "Bài hát chủ đề Gravity Lab": { en: "Gravity Lab theme song", fr: "Chanson-thème de Gravity Lab" },
+  "Từ quả táo của Newton tới mô hình trọng lực trong thương mại": {
+    en: "From Newton’s apple to the gravity model of trade",
+    fr: "De la pomme de Newton au modèle de gravité du commerce",
+  },
+  "bản tiếng Việt": { en: "Vietnamese version", fr: "version vietnamienne" },
+  "bản tiếng Anh": { en: "English version", fr: "version anglaise" },
+  "R&B ballad": { en: "R&B ballad", fr: "Ballade R&B" },
 };
 
 /** Mẫu có số: "Khổ 2" → "Verse 2", "Điệp khúc 2" → "Chorus 2", "Dẫn 2" → "Lead-in 2" */
