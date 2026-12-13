@@ -329,13 +329,18 @@ test("bộ Gravity Lab: hai bài chủ đề, lời chạy theo nhạc, có link
   await expect(page.locator(".lyric-line").first()).toContainText("An apple falls beneath the stars");
 });
 
-test("«Harbor Light»: đĩa đơn mới của Hương, phát từ trang songbook", async ({ page }) => {
+test("«Harbor Light»: đĩa đơn mới của Hương, có lời chạy theo nhạc, phát từ trang songbook", async ({ page }) => {
   await openApp(page);
   const row = page.locator('[data-song-id="harbor-light"]');
   await row.scrollIntoViewIfNeeded();
   await expect(row).toContainText("Harbor Light");
   await page.goto("/?bai=harbor-light");
   await expect(page.locator("[data-screen-title]")).toHaveText("Harbor Light");
+  // Lời ba thứ tiếng: mở đầu tiếng Anh, khổ 1 tiếng Việt, câu kết thì thầm tiếng Pháp.
+  const lines = page.locator(".lyric-line");
+  await expect(lines.first()).toContainText("Night is wide, the water slow");
+  await expect(lines.filter({ hasText: "Đò khuya trôi giữa đêm dài lặng gió" })).toHaveCount(1);
+  await expect(lines.last()).toContainText("Doucement... doucement...");
   await page.getByRole("button", { name: "Phát", exact: true }).first().click();
   await expect
     .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))

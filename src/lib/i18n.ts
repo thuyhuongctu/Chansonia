@@ -422,6 +422,15 @@ const DATA: Record<string, Row> = {
   "bản tiếng Việt": { en: "Vietnamese version", fr: "version vietnamienne" },
   "bản tiếng Anh": { en: "English version", fr: "version anglaise" },
   "R&B ballad": { en: "R&B ballad", fr: "Ballade R&B" },
+  "68 nhịp mỗi phút": { en: "68 BPM", fr: "68 BPM" },
+  "giọng nữ nhiều hơi, thật gần": { en: "breathy, intimate female lead", fr: "voix féminine soufflée, tout près" },
+  "piano dạ, dây thính phòng, cello": { en: "felt piano, chamber strings, cello", fr: "piano feutré, cordes de chambre, violoncelle" },
+  "khổ rap nửa nói nửa hát": { en: "a slow half-spoken rap verse", fr: "un couplet rap lent, mi-parlé" },
+  "Một mình chèo đò trong đêm": { en: "Rowing alone through the night", fr: "Seule à la rame dans la nuit" },
+  "Tự thắp ngọn đèn nhỏ, chờ ngày bến đỗ": {
+    en: "Carrying her own small light toward a harbor",
+    fr: "Sa petite lampe à la main, vers un port",
+  },
 };
 
 /** Mẫu có số: "Khổ 2" → "Verse 2", "Điệp khúc 2" → "Chorus 2", "Dẫn 2" → "Lead-in 2" */

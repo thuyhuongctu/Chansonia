@@ -28,6 +28,7 @@ import { song as nuocNamSong } from "@/songs/games/trong-toi-co-mot-nuoc-nam";
 import { song as cungDiSong } from "@/songs/kinhte-chung-ta-cung-di";
 import { song as tomorrowSong } from "@/songs/kinhte-we-create-tomorrow";
 import { song as nhanhXuanSong } from "@/songs/huong-nhanh-xuan-ben-cua-so";
+import { song as harborLightSong } from "@/songs/huong-harbor-light";
 import { song as symphonySong } from "@/songs/bizon-the-symphony-of-decisions";
 import { song as gravityViSong } from "@/songs/gravity-tu-mot-qua-tao-roi";
 import { song as gravityEnSong } from "@/songs/gravity-from-an-apple-to-the-stars";
@@ -203,16 +204,8 @@ const HUONG: Collection = {
     // Đĩa đơn có lời chạy theo nhạc (mốc lấy từ MV) — xem tệp bài hát.
     compile(nhanhXuanSong),
 
-    // Đĩa đơn 13/12/2026, phát từ trang songbook. Chưa có lời trong app: tác giả chưa gửi lời bài hát.
-    extra(
-      "harbor-light",
-      11,
-      "Harbor Light",
-      "Đĩa đơn · Tiếng Việt · R&B ballad",
-      sb("harbor-light.mp3"),
-      "4:53",
-      { accent: "#2f5f7a" },
-    ),
+    // Đĩa đơn 13/12/2026, lời chạy theo nhạc (mốc do máy dò) — xem tệp bài hát.
+    compile(harborLightSong),
   ],
   videos: [
     {
