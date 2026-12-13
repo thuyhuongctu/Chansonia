@@ -330,3 +330,22 @@ test("«The Symphony of Decisions» phát được: tệp nhạc đi cùng app (
     .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))
     .toMatch(/\/media\/the-symphony-of-decisions\.mp3$/);
 });
+
+test.describe("Link tải app trên Google Play", () => {
+  const URL = "https://play.google.com/store/apps/details?id=com.jemappellehuong.songbook";
+
+  test("có ở cuối thư viện và trong Cài đặt", async ({ page }) => {
+    await openApp(page);
+    await expect(page.locator("[data-library-list] [data-play-store]")).toHaveAttribute("href", URL);
+    await page.locator("[data-settings-open]").click();
+    await expect(page.locator("[data-settings] [data-play-store]")).toHaveAttribute("href", URL);
+  });
+
+  test("không hiện khi đang mở chính app Android", async ({ page }) => {
+    await page.addInitScript(() => {
+      (window as unknown as { Capacitor: unknown }).Capacitor = { isNativePlatform: () => true };
+    });
+    await openApp(page);
+    await expect(page.locator("[data-play-store]")).toHaveCount(0);
+  });
+});
