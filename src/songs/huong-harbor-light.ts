@@ -24,6 +24,7 @@ export const song: RawSong = {
   meta: "Đĩa đơn · Tiếng Việt · Tiếng Anh · R&B ballad",
   note: "Một mình chèo đò trong đêm · Tự thắp ngọn đèn nhỏ, chờ ngày bến đỗ",
   accent: "#2f5f7a",
+  coverSrc: "art/harbor-light-cover.webp",
   style:
     "R&B ballad · 68 nhịp mỗi phút · giọng nữ nhiều hơi, thật gần · piano dạ, dây thính phòng, cello · khổ rap nửa nói nửa hát",
   signature: "«She chose a river of stone / Carrying her own small light.»",
