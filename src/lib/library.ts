@@ -241,12 +241,12 @@ const HUONG: Collection = {
       poster: "video/nhanh-xuan-ben-cua-so.webp",
     },
     {
-      // MV lời bài hát (13/12/2026): Hương chèo xuồng qua sáu chặng của hành trình vũ trụ ở jemappellehuong.com.
+      // MV lời bài hát (bản dựng lại 14/12/2026): Hương qua sáu chặng của hành trình vũ trụ ở jemappellehuong.com, nhiều dáng (chèo xuồng, ôm sen sáng, đi trên sông đá, đàn nguyệt).
       id: "harbor-light-mv",
       title: "Harbor Light",
       meta: "Lyric video · Tiếng Việt · English",
       duration: "4:53",
-      youtube: "R2TRoozkyIk",
+      youtube: "YhyTFVFCXOs",
       poster: "video/harbor-light.webp",
     },
   ],
