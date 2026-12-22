@@ -117,7 +117,7 @@ test.describe("Chức năng như các app nhạc", () => {
     // Trang chia sẻ có tên và ảnh riêng của video cho ô xem trước của Zalo, Facebook.
     const html = await (await page.request.get(link)).text();
     expect(html).toContain(`<meta property="og:title" content="${title}" />`);
-    expect(html).toContain('content="https://i.ytimg.com/vi/ANzsAz6Nmyo/hqdefault.jpg"');
+    expect(html).toContain('content="https://i.ytimg.com/vi/ykoC-XIfEGo/hqdefault.jpg"');
 
     await page.goto(link);
     await expect(page.locator("[data-screen-title]")).toHaveText(title);

@@ -347,6 +347,24 @@ test("«Harbor Light»: đĩa đơn mới của Hương, có lời chạy theo n
     .toBe("https://jemappellehuong.com/assets/audio/harbor-light.mp3");
 });
 
+test("«La Maison de Madame Hương»: bài chủ đề Hương Station, lời ba thứ tiếng chạy theo nhạc, phát từ trang chủ", async ({ page }) => {
+  await openApp(page);
+  const row = page.locator('[data-song-id="huong-station"]');
+  await row.scrollIntoViewIfNeeded();
+  await expect(row).toContainText("La Maison de Madame Hương");
+  await page.goto("/?bai=huong-station");
+  await expect(page.locator("[data-screen-title]")).toHaveText("La Maison de Madame Hương");
+  // Mở đầu thì thầm tiếng Anh, khổ 1 tiếng Việt, câu cuối thì thầm tiếng Pháp.
+  const lines = page.locator(".lyric-line");
+  await expect(lines.first()).toContainText("Somewhere beyond the river");
+  await expect(lines.filter({ hasText: "Bên dòng sông quê yên bình" })).toHaveCount(1);
+  await expect(lines.last()).toContainText("Je m'appelle Hương.");
+  await page.getByRole("button", { name: "Phát", exact: true }).first().click();
+  await expect
+    .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))
+    .toBe("https://jemappellehuong.com/assets/audio/huong-station-la-maison-de-madame-huong-v3.mp3");
+});
+
 test("MV «Harbor Light» có trong mục Video của Hương, kèm ảnh bìa riêng; bài hát có ảnh bìa", async ({ page }) => {
   await openApp(page);
   // ảnh bìa của bài nằm ngay ở dòng bài hát trong danh sách

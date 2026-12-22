@@ -69,6 +69,9 @@
       @media (min-width: 1024px) {
         .tuyet-an { bottom: calc(92px + env(safe-area-inset-bottom, 0px)) !important; }
       }
+      /* 22/12/2026: nút «Ẩn tuyết» (z-index 66) đè lên nút trong các tấm hộp thoại (Hẹn giờ tắt nhạc…) trên điện
+         thoại, khách bấm nhầm; đang mở hộp thoại thì ẩn nút, đóng lại thì hiện. */
+      body:has([role="dialog"]) .tuyet-an { visibility: hidden !important; }
     </style>
     <script src="./tuyet-roi.js" defer data-vi-tri="trai" data-cach-day="168" data-dong="[data-player-bar] button.press-lg"></script>
     <script type="module" src="/src/main.tsx"></script>

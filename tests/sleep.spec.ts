@@ -25,6 +25,23 @@ test.describe("Hẹn giờ tắt nhạc", () => {
     await expect(nut).not.toHaveAttribute("data-active", "true");
   });
 
+  test("mùa tuyết: nút «Ẩn tuyết» không đè lên tấm hẹn giờ, đóng tấm thì hiện lại", async ({ page }) => {
+    await page.goto("/?tuyet=1", { waitUntil: "load" });
+    const tuyet = page.locator(".tuyet-an");
+    await expect(tuyet).toBeVisible();
+
+    await page.getByRole("button", { name: "Hẹn giờ tắt nhạc" }).click();
+    const tam = page.getByRole("dialog", { name: "Hẹn giờ tắt nhạc" });
+    await expect(tam).toBeVisible();
+    await expect(tuyet).toBeHidden();
+    await tam.getByRole("button", { name: "15 phút", exact: true }).click({ timeout: 5000 });
+    await expect(tam.getByRole("button", { name: "15 phút", exact: true })).toHaveAttribute("aria-pressed", "true");
+
+    await page.keyboard.press("Escape");
+    await expect(tam).toHaveCount(0);
+    await expect(tuyet).toBeVisible();
+  });
+
   test("bấm ra ngoài hoặc phím Esc thì đóng tấm hẹn giờ", async ({ page }) => {
     await openApp(page);
     const nut = page.getByRole("button", { name: "Hẹn giờ tắt nhạc" });

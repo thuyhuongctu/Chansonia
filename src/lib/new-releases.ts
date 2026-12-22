@@ -5,6 +5,7 @@
  */
 export const NEW_RELEASES: Record<string, string> = {
   // Bài hát
+  "huong-station": "2026-12-22",
   "harbor-light": "2026-12-13",
   "gravity-tu-mot-qua-tao-roi": "2026-12-13",
   "gravity-from-an-apple-to-the-stars": "2026-12-13",
