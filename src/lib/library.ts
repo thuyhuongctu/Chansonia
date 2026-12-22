@@ -342,10 +342,10 @@ const BIZON_COLLECTION: Collection = {
     {
       id: "bizon-mv-lesprit",
       title: "BizOn – L’Esprit du Mékong",
-      meta: "MV · YouTube",
-      duration: "5:17",
-      youtube: "ANzsAz6Nmyo",
-      poster: `https://i.ytimg.com/vi/ANzsAz6Nmyo/hqdefault.jpg`,
+      // 22/12/2026: bản cũ (ANzsAz6Nmyo) không còn trên YouTube; thay bằng lyric video tác giả đăng lại.
+      meta: "Lyric video · YouTube",
+      youtube: "ykoC-XIfEGo",
+      poster: `https://i.ytimg.com/vi/ykoC-XIfEGo/hqdefault.jpg`,
     },
     {
       id: "bizon-mv-mekong-sunfire",
