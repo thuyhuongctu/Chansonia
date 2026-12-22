@@ -29,6 +29,7 @@ import { song as cungDiSong } from "@/songs/kinhte-chung-ta-cung-di";
 import { song as tomorrowSong } from "@/songs/kinhte-we-create-tomorrow";
 import { song as nhanhXuanSong } from "@/songs/huong-nhanh-xuan-ben-cua-so";
 import { song as harborLightSong } from "@/songs/huong-harbor-light";
+import { song as huongStationSong } from "@/songs/huong-station-la-maison-de-madame-huong";
 import { song as symphonySong } from "@/songs/bizon-the-symphony-of-decisions";
 import { song as gravityViSong } from "@/songs/gravity-tu-mot-qua-tao-roi";
 import { song as gravityEnSong } from "@/songs/gravity-from-an-apple-to-the-stars";
@@ -206,6 +207,9 @@ const HUONG: Collection = {
 
     // Đĩa đơn 13/12/2026, lời chạy theo nhạc (mốc do máy dò) — xem tệp bài hát.
     compile(harborLightSong),
+
+    // Bài chủ đề «Hương Station» 22/12/2026, lời chạy theo nhạc (mốc do máy dò) — xem tệp bài hát.
+    compile(huongStationSong),
   ],
   videos: [
     {

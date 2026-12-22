@@ -427,6 +427,17 @@ const DATA: Record<string, Row> = {
   "piano dạ, dây thính phòng, cello": { en: "felt piano, chamber strings, cello", fr: "piano feutré, cordes de chambre, violoncelle" },
   "khổ rap nửa nói nửa hát": { en: "a slow half-spoken rap verse", fr: "un couplet rap lent, mi-parlé" },
   "Một mình chèo đò trong đêm": { en: "Rowing alone through the night", fr: "Seule à la rame dans la nuit" },
+  // «La Maison de Madame Hương» (22/12/2026)
+  "Bài hát chủ đề": { en: "Theme song", fr: "Chanson-thème" },
+  Cinematic: { en: "Cinematic", fr: "Cinématique" },
+  "Hương Station": { en: "Hương Station", fr: "Hương Station" },
+  "Từ sông Mê Kông tới những vì sao": { en: "From the Mekong to the stars", fr: "Du Mékong aux étoiles" },
+  "piano, cello, dàn dây, hợp xướng": { en: "piano, cello, strings, choir", fr: "piano, violoncelle, cordes, chœur" },
+  "giọng nữ, thì thầm tiếng Anh và tiếng Pháp": {
+    en: "female lead, whispered English and French",
+    fr: "voix féminine, murmures en anglais et en français",
+  },
+  "khổ rap nói tiếng Anh": { en: "a spoken English rap verse", fr: "un couplet rap parlé en anglais" },
   "Tự thắp ngọn đèn nhỏ, chờ ngày bến đỗ": {
     en: "Carrying her own small light toward a harbor",
     fr: "Sa petite lampe à la main, vers un port",
