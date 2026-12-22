@@ -362,7 +362,7 @@ test("«La Maison de Madame Hương»: bài chủ đề Hương Station, lời b
   await page.getByRole("button", { name: "Phát", exact: true }).first().click();
   await expect
     .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))
-    .toBe("https://jemappellehuong.com/assets/audio/huong-station-la-maison-de-madame-huong.mp3");
+    .toBe("https://jemappellehuong.com/assets/audio/huong-station-la-maison-de-madame-huong-v3.mp3");
 });
 
 test("MV «Harbor Light» có trong mục Video của Hương, kèm ảnh bìa riêng; bài hát có ảnh bìa", async ({ page }) => {
