@@ -18,7 +18,7 @@
 /* Tăng số này lên khi muốn mọi máy dọn sạch kho cũ và lưu lại từ đầu.
    Không liên quan tới số phiên bản của ứng dụng: tệp JS/CSS đã có mã băm
    trong tên nên bản mới tự có khoá riêng, không bị lẫn với bản cũ. */
-const CACHE = "chansonia-shell-6";
+const CACHE = "chansonia-shell-7";
 
 /* Kho bài tải về — tên cố định, không dọn khi đổi phiên bản. */
 const OFFLINE = "chansonia-offline";

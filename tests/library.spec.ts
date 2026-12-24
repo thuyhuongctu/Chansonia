@@ -376,6 +376,16 @@ test("MV «Harbor Light» có trong mục Video của Hương, kèm ảnh bìa r
   await expect(row.locator("img")).toHaveAttribute("src", "video/harbor-light.webp");
 });
 
+test("MV «La Maison de Madame Hương» có trong mục Video của Hương, bài hát có ảnh bìa", async ({ page }) => {
+  await openApp(page);
+  await expect(page.locator('[data-song-id="huong-station"] img').first()).toHaveAttribute("src", "art/la-maison-de-madame-huong-cover.webp");
+  await page.getByRole("tab", { name: /^Video ·/ }).click();
+  const row = page.locator('[data-video-id="la-maison-de-madame-huong-mv"]');
+  await expect(row).toContainText("La Maison de Madame Hương");
+  await expect(row).toContainText("6:28");
+  await expect(row.locator("img")).toHaveAttribute("src", "art/la-maison-de-madame-huong-cover.webp");
+});
+
 test("MV «The Symphony of Decisions» có trong mục Video của BizOnland, kèm ảnh bìa riêng", async ({ page }) => {
   await openApp(page);
   await page.getByRole("tab", { name: "BizOnland", exact: true }).click();
