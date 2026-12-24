@@ -24,6 +24,8 @@ export const song: RawSong = {
   meta: "Đĩa đơn · Tiếng Anh · Tiếng Việt · Tiếng Pháp · Cinematic",
   note: "Hương Station · Từ sông Mê Kông tới những vì sao",
   accent: "#2b3a67",
+  // Ảnh bìa = ảnh bìa MV lời bài hát trên YouTube (yBs_iV63jxA), tác giả gửi 24/12/2026.
+  coverSrc: "art/la-maison-de-madame-huong-cover.webp",
   style:
     "Cinematic · piano, cello, dàn dây, hợp xướng · giọng nữ, thì thầm tiếng Anh và tiếng Pháp · khổ rap nói tiếng Anh",
   signature: "«Welcome to Hương Station, / Where every dream finds its way.»",

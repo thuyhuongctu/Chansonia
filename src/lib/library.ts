@@ -253,6 +253,15 @@ const HUONG: Collection = {
       youtube: "YhyTFVFCXOs",
       poster: "video/harbor-light.webp",
     },
+    {
+      // MV lời bài hát đăng ngày 24/12/2026: từ ngôi nhà ven sông sen, Hương chèo xuồng rồi bay lên trạm vũ trụ, trở về dòng sông ở câu cuối.
+      id: "la-maison-de-madame-huong-mv",
+      title: "La Maison de Madame Hương",
+      meta: "Lyric video · English · Tiếng Việt · Français",
+      duration: "6:28",
+      youtube: "yBs_iV63jxA",
+      poster: "art/la-maison-de-madame-huong-cover.webp",
+    },
   ],
 };
 
