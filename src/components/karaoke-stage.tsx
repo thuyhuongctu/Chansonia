@@ -310,7 +310,7 @@ function SongAside() {
       {song.style ? (
         <p className="mt-2 font-sans text-xs leading-relaxed text-muted">
           <span className="font-semibold text-ink">{t("Phong cách: ")}</span>
-          {song.style}
+          {td(song.style)}
         </p>
       ) : null}
 

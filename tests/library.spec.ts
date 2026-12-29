@@ -365,6 +365,29 @@ test("«La Maison de Madame Hương»: bài chủ đề Hương Station, lời b
     .toBe("https://jemappellehuong.com/assets/audio/huong-station-la-maison-de-madame-huong-v3.mp3");
 });
 
+test("«Trước ánh bình minh»: bài hát đón năm mới, lời ba thứ tiếng chạy theo nhạc, có ảnh bìa, phát từ trang chủ", async ({ page }) => {
+  await openApp(page);
+  const row = page.locator('[data-song-id="truoc-anh-binh-minh"]');
+  await row.scrollIntoViewIfNeeded();
+  await expect(row).toContainText("Trước ánh bình minh");
+  await expect(row.locator("img").first()).toHaveAttribute("src", /art\/truoc-anh-binh-minh-cover\.webp$/);
+  await page.goto("/?bai=truoc-anh-binh-minh");
+  await expect(page.locator("[data-screen-title]")).toHaveText("Trước ánh bình minh");
+  // Mở đầu thì thầm tiếng Anh, khổ 1 tiếng Việt, có lời tiếng Pháp, đếm ngược đủ mười số, câu cuối tiếng Việt.
+  const lines = page.locator(".lyric-line");
+  await expect(lines).toHaveCount(92);
+  await expect(lines.first()).toContainText("Somewhere beyond the silence...");
+  await expect(lines.filter({ hasText: "Tôi nhớ những gương mặt thân quen" })).toHaveCount(1);
+  await expect(lines.filter({ hasText: "Que la paix soit dans vos maisons" })).toHaveCount(1);
+  for (const so of ["Mười...", "Chín...", "Tám...", "Bảy...", "Sáu...", "Năm...", "Bốn...", "Ba...", "Hai...", "Một..."])
+    await expect(lines.filter({ hasText: new RegExp("^\\s*" + so.replace(/\./g, "\\.") + "\\s*$") })).toHaveCount(1);
+  await expect(lines.last()).toContainText("Khi bình minh thức giấc...");
+  await page.getByRole("button", { name: "Phát", exact: true }).first().click();
+  await expect
+    .poll(() => page.evaluate(() => document.querySelector("audio")?.src ?? ""))
+    .toBe("https://jemappellehuong.com/assets/audio/truoc-anh-binh-minh.mp3");
+});
+
 test("MV «Harbor Light» có trong mục Video của Hương, kèm ảnh bìa riêng; bài hát có ảnh bìa", async ({ page }) => {
   await openApp(page);
   // ảnh bìa của bài nằm ngay ở dòng bài hát trong danh sách
