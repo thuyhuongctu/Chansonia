@@ -32,7 +32,7 @@ Vietnamese history games.
 | **Web** | [chansonia.jemappellehuong.com/app/](https://chansonia.jemappellehuong.com/app/). The root address forwards to the app and opens its **About** screen. Redeployed on every push to `main`. |
 | **Android** | Capacitor project in `android/`, shipped to Google Play as an `.aab` (`com.jemappellehuong.songbook`, v1.2.0). |
 | **iOS** | Capacitor project in `ios/`, ready for Xcode, TestFlight and the App Store. |
-| **Library** | 6 collections · 41 songs · 21 videos |
+| **Library** | 6 collections · 42 songs · 22 videos |
 | **Interface** | English by default, Vietnamese and French one tap away |
 | **Privacy** | No account, no backend, no analytics, no tracking |
 
@@ -61,7 +61,7 @@ Vietnamese history games.
 
 | Collection | Songs | Videos | Synced lyrics | Source | DOI |
 |---|:-:|:-:|:-:|---|---|
-| **La Maison de Madame Hương** | 11 | 4 | 8 | [jemappellehuong.com](https://jemappellehuong.com/) | [10.5281/zenodo.22003853](https://doi.org/10.5281/zenodo.22003853) |
+| **La Maison de Madame Hương** | 13 | 6 | 11 | [jemappellehuong.com](https://jemappellehuong.com/) | [10.5281/zenodo.22003853](https://doi.org/10.5281/zenodo.22003853) |
 | **BizOnland** | 19 | 10 | 1 | [bizonland.com](https://bizonland.com/) | [10.5281/zenodo.23325489](https://doi.org/10.5281/zenodo.23325489) |
 | **M-AIDA** | 2 | | | | [10.5281/zenodo.21850575](https://doi.org/10.5281/zenodo.21850575) |
 | **Vietnamese History Game Portal** | 4 | 6 | 4 | [Vietnamese-History-Games](https://games.jemappellehuong.com/) | [10.5281/zenodo.21850564](https://doi.org/10.5281/zenodo.21850564) |
