@@ -431,7 +431,7 @@ function SongCredits() {
   const rows: [string, React.ReactNode][] = [
     [t("Thuộc bộ sưu tập"), col.name],
     ...(album ? [[t("Album"), td(album.title)] as [string, React.ReactNode]] : []),
-    [t("Nhạc và lời"), t("Thuộc bản quyền của {x}", { x: owner })],
+    [t("Nhạc và lời"), song.authors ?? t("Thuộc bản quyền của {x}", { x: owner })],
     [
       "DOI",
       <a

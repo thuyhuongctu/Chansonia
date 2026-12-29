@@ -373,7 +373,8 @@ test("«Trước ánh bình minh»: bài hát đón năm mới, lời ba thứ t
   await expect(row.locator("img").first()).toHaveAttribute("src", /art\/truoc-anh-binh-minh-cover\.webp$/);
   await page.goto("/?bai=truoc-anh-binh-minh");
   await expect(page.locator("[data-screen-title]")).toHaveText("Trước ánh bình minh");
-  await expect(page.getByText("Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú").first()).toBeVisible();
+  // ô «Thông tin bài hát» ghi đủ hai tác giả, trên cả điện thoại và máy tính
+  await expect(page.locator("[data-credits]")).toContainText("Đỗ Thùy Hương & Phan Anh Tú");
   // Mở đầu thì thầm tiếng Anh, khổ 1 tiếng Việt, có lời tiếng Pháp, đếm ngược đủ mười số, câu cuối tiếng Việt.
   const lines = page.locator(".lyric-line");
   await expect(lines).toHaveCount(92);

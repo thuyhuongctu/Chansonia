@@ -59,6 +59,8 @@ export type RawSong = {
   signature?: string;
   /** Ảnh đất sét minh hoạ cho bài, hiện ở màn hình bài hát và trang lời */
   pictures?: Picture[];
+  /** Người viết lời và nhạc của riêng bài này; bỏ trống thì ghi chủ bản quyền của bộ sưu tập */
+  authors?: string;
   /** DOI riêng của bài (Zenodo); bỏ trống thì dùng DOI của bộ sưu tập */
   doi?: string;
   /** Đánh dấu bài hát chủ đề của album */
