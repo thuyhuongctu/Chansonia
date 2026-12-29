@@ -29,7 +29,7 @@ export const song: RawSong = {
   // Ảnh bìa vẽ bằng mã ngày 29/12/2026 (bình minh trên sông, ngọn đèn trôi), chưa có ảnh bìa của tác giả.
   coverSrc: "art/truoc-anh-binh-minh-cover.webp",
   style:
-    "Cinematic · piano, violin, cello, dàn dây, hợp xướng · giọng nữ, thì thầm tiếng Anh và tiếng Pháp · đếm ngược mười số",
+    "Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú · Cinematic · piano, violin, cello, dàn dây, hợp xướng · giọng nữ, thì thầm tiếng Anh và tiếng Pháp · đếm ngược mười số",
   signature: "«Xin giữ lại những điều đẹp nhất, / Những yêu thương chưa nói thành lời.»",
   audioSrc: "https://jemappellehuong.com/assets/audio/truoc-anh-binh-minh.mp3",
   durationMs: 398688,

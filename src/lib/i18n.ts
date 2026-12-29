@@ -410,6 +410,7 @@ const DATA: Record<string, Row> = {
   "English": { en: "English", fr: "Anglais" },
   "Lời ký tên": { en: "Signature", fr: "Signature" },
   "Bài hát của Cổng Trò Chơi Sử Việt": { en: "Song of the Vietnamese History Game Portal", fr: "Chanson du portail de jeux d'histoire du Viêt Nam" },
+  "Lời và nhạc: Đỗ Thùy Hương & Phan Anh Tú": { en: "Words & music: Đỗ Thùy Hương & Phan Anh Tú", fr: "Paroles et musique : Đỗ Thùy Hương & Phan Anh Tú" },
   "Lời và nhạc: Đỗ Thùy Hương": { en: "Words & music: Đỗ Thùy Hương", fr: "Paroles et musique : Đỗ Thùy Hương" },
   // Gravity Lab và «Harbor Light» (13/12/2026)
   "Bài hát chủ đề của Gravity Lab, tiếng Việt và tiếng Anh": {
