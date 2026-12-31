@@ -18,7 +18,7 @@
 /* Tăng số này lên khi muốn mọi máy dọn sạch kho cũ và lưu lại từ đầu.
    Không liên quan tới số phiên bản của ứng dụng: tệp JS/CSS đã có mã băm
    trong tên nên bản mới tự có khoá riêng, không bị lẫn với bản cũ. */
-const CACHE = "chansonia-shell-8";
+const CACHE = "chansonia-shell-9";
 
 /* Kho bài tải về — tên cố định, không dọn khi đổi phiên bản. */
 const OFFLINE = "chansonia-offline";
@@ -36,6 +36,8 @@ const SHELL = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./tuyet-roi.js",
+  "./phao-hoa.js",
+  "./huong-be-mui-don-xuan-2027-v1.webp",
 ];
 
 const AUDIO_EXT = /\.(mp3|m4a|aac|ogg|opus|wav|flac)$/i;
